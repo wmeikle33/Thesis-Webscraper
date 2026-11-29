@@ -113,10 +113,10 @@ Unit tests should feed stored HTML into your parse functions (no live web access
 Troubleshooting
 I get AttributeError: 'WebDriver' object has no attribute 'find_element_by_*'
 You’re on Selenium 4. Replace legacy calls like:
-## old (Selenium 3)
+## Old (Selenium 3)
 el = driver.find_element_by_css_selector("div.post-content")
 with:
-## new (Selenium 4)
+## New (Selenium 4)
 from selenium.webdriver.common.by import By
 el = driver.find_element(By.CSS_SELECTOR, "div.post-content")
 Use explicit waits:
