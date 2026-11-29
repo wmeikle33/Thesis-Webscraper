@@ -163,39 +163,64 @@ The project is organized into the following directories:
 ```text
 
 Thesis-Webscraper/
-├── config/
-│   ├── scraping.yaml
-│   ├── analysis.yaml
-│   └── nlp/
-│       ├── automotive_dictionary.txt
-│       ├── chinese_stopwords.txt
-│       ├── sentiment_lexicon.json
-│       ├── brand_aliases.json
-│       └── ev_keywords.json
-│
 ├── src/
-│   ├── financial/
+│   ├── scraping/
+│   │   ├── browser.py
+│   │   ├── crawler.py
+│   │   ├── parser.py
+│   │   ├── pagination.py
+│   │   ├── retry.py
+│   │   └── rate_limiter.py
+│   │
+│   ├── data/
 │   │   ├── ingestion.py
-│   │   ├── returns.py
-│   │   └── alignment.py
+│   │   ├── validation.py
+│   │   ├── deduplication.py
+│   │   ├── transformations.py
+│   │   ├── storage.py
+│   │   └── schemas.py
 │   │
-│   ├── pipelines/
-│   │   ├── scraping_pipeline.py
-│   │   ├── nlp_pipeline.py
-│   │   ├── analysis_pipeline.py
-│   │   └── full_pipeline.py
+│   ├── nlp/
+│   │   ├── clean_text.py
+│   │   ├── tokenize.py
+│   │   ├── stopwords.py
+│   │   ├── normalize.py
+│   │   ├── keywords.py
+│   │   ├── sentiment.py
+│   │   └── embeddings.py
 │   │
-│   └── visualization/
-│       ├── keyword_trends.py
-│       ├── sentiment_trends.py
-│       ├── pca_plots.py
-│       ├── regression_plots.py
-│       └── diagnostics_plots.py
+│   ├── analysis/
+│   │   ├── feature_matrix.py
+│   │   ├── standardization.py
+│   │   ├── pca.py
+│   │   ├── regression.py
+│   │   ├── diagnostics.py
+│   │   └── interpretation.py
+│   │
+│   ├── visualization/
+│   │   ├── text_plots.py
+│   │   ├── pca_plots.py
+│   │   └── regression_plots.py
+│   │
+│   ├── config.py
+│   └── main.py
 │
-└── tests/
-    ├── unit/
-    ├── integration/
-    └── fixtures/
+├── data/
+│   ├── raw/
+│   ├── processed/
+│   └── sample/
+│
+├── docs/
+├── notebooks/
+├── tests/
+├── .github/
+│   └── workflows/
+│       └── tests.yml
+│
+├── pyproject.toml
+├── README.md
+├── USAGE.md
+└── LICENSE
 
 ```
 ## Quality checks
