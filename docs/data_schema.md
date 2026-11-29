@@ -1,6 +1,7 @@
 This project produces the following datasets:
 
 1. `autohome_posts.csv` — main dataset of scraped Autohome blog posts.
+2. `analysis_results.csv` - main results of analysis pipeline
 
 ## Dataset: `autohome_posts.csv`
 
