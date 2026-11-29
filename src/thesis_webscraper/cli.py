@@ -53,10 +53,8 @@ def run(
     summary_path = out_dir.parent / "run_summary.json"
     summary_path.write_text(json.dumps(result.to_dict(), indent=2), encoding="utf-8")
 
-
 def main():
     app()
-
 
 if __name__ == "__main__":
     main()
