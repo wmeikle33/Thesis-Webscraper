@@ -161,19 +161,41 @@ The project is organized into the following directories:
 ## Repository structure
 
 ```text
-.
-├── .github/workflows/   # CI configuration
-├── data/                # Output data and sample artifacts
-├── docs/                # Additional project documentation
-├── src/                 # Python package source code
-├── tests/               # Automated tests and fixtures
-├── notebooks/    
-├── Changelog.md
-├── LICENSE
-├── MIGRATING.md
-├── README.md
-├── USAGE.md
-└── pyproject.toml
+
+Thesis-Webscraper/
+├── config/
+│   ├── scraping.yaml
+│   ├── analysis.yaml
+│   └── nlp/
+│       ├── automotive_dictionary.txt
+│       ├── chinese_stopwords.txt
+│       ├── sentiment_lexicon.json
+│       ├── brand_aliases.json
+│       └── ev_keywords.json
+│
+├── src/
+│   ├── financial/
+│   │   ├── ingestion.py
+│   │   ├── returns.py
+│   │   └── alignment.py
+│   │
+│   ├── pipelines/
+│   │   ├── scraping_pipeline.py
+│   │   ├── nlp_pipeline.py
+│   │   ├── analysis_pipeline.py
+│   │   └── full_pipeline.py
+│   │
+│   └── visualization/
+│       ├── keyword_trends.py
+│       ├── sentiment_trends.py
+│       ├── pca_plots.py
+│       ├── regression_plots.py
+│       └── diagnostics_plots.py
+│
+└── tests/
+    ├── unit/
+    ├── integration/
+    └── fixtures/
 
 ```
 ## Quality checks
